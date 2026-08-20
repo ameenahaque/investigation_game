@@ -1,15 +1,16 @@
 use std::io;
 
 fn main() {
-    loop {
-        println!();
-        println!("================================");
-        println!("       🔐 WHO HACKED ME?");
-        println!("================================");
-        println!();
-        println!("     CYBERSECURITY INVESTIGATION");
-        println!();
+    // Main title — appears only once
+    println!("================================");
+    println!("       🔐 WHO HACKED ME?");
+    println!("================================");
+    println!();
+    println!("     CYBERSECURITY INVESTIGATION");
+    println!();
 
+    // Main menu loop
+    loop {
         println!("[1] Start Investigation");
         println!("[2] How to Play");
         println!("[3] Exit");
@@ -29,13 +30,17 @@ fn main() {
 
             "2" => {
                 println!();
-                println!("📖 HOW TO PLAY");
+                println!("================================");
+                println!("        📖 HOW TO PLAY");
+                println!("================================");
                 println!();
                 println!("1. Investigate the evidence.");
                 println!("2. Examine the suspects.");
-                println!("3. Find clues and identify the hacker.");
+                println!("3. Find clues.");
+                println!("4. Identify the hacker.");
                 println!();
                 println!("Returning to main menu...");
+                println!();
             }
 
             "3" => {
@@ -48,6 +53,7 @@ fn main() {
                 println!();
                 println!("❌ Invalid choice.");
                 println!("Please enter 1, 2, or 3.");
+                println!();
             }
         }
     }
